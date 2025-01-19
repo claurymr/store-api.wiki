@@ -7,7 +7,7 @@
 > - [Product Service](https://github.com/claurymr/product-service) 
 > - [Inventory Service](https://github.com/claurymr/inventory-service) 
 
-> The service will be available at `http://localhost:8000` or `https://localhost:8001`.
+The service will be available at `http://localhost:8000` or `https://localhost:8001`.
 
 ## Overview
 The Store API is an API Gateway designed to handle routing to other apis, and services/microservices. It provides common endpoints for all requests and re-routes them to their respective api or service.
