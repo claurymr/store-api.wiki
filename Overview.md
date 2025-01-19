@@ -16,4 +16,5 @@ This solution uses Docker for containerization, making it easy to run on macOS, 
 
 ## Architectural and Flow Diagram
 
+![Sistema de Inventario](https://github.com/user-attachments/assets/b0438147-2c50-470f-85c6-9eebead4e5ce)
 
